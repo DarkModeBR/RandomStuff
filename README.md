@@ -12,8 +12,7 @@
 <p align="center">
   <a href="#extensoes"><b>🧩 Extensões</b></a> &nbsp;•&nbsp;
   <a href="#programas"><b>💻 Programas</b></a> &nbsp;•&nbsp;
-  <a href="#mobile"><b>📱 Mobile</b></a> &nbsp;•&nbsp;
-  <a href="#como-instalar"><b>📦 Como instalar</b></a>
+  <a href="#mobile"><b>📱 Mobile</b></a>
 </p>
 
 <br>
@@ -56,45 +55,6 @@
 
 <br>
 
-<a id="como-instalar"></a>
-
-## 📦 Como instalar
-
-> Clique no card de qualquer projeto para baixar o `.zip`.
-
-<details>
-<summary><b>🧩 Extensões</b> (Chrome, Edge, Brave, Opera…)</summary>
-<br>
-
-1. Baixe o `.zip` da extensão e extraia a pasta.
-2. Abra `chrome://extensions` (no Edge: `edge://extensions`).
-3. Ative o **Modo do desenvolvedor**.
-4. Clique em **Carregar sem compactação** e escolha a pasta extraída.
-
-</details>
-
-<details>
-<summary><b>💻 Programas</b> (Windows)</summary>
-<br>
-
-1. Baixe o `.zip` e extraia o `.exe`.
-2. Dê dois cliques para abrir.
-3. Se o Windows SmartScreen aparecer, clique em **Mais informações → Executar assim mesmo**.
-
-</details>
-
-<details>
-<summary><b>📱 Mobile</b> (Android)</summary>
-<br>
-
-1. Baixe o `.zip` no celular e extraia o `.apk`.
-2. Toque no `.apk` para instalar.
-3. Se pedir, permita **Instalar apps desconhecidos** para o app que você usou para abrir o arquivo.
-
-</details>
-
-<br>
-
 <p align="center">
-  <img src=".github/assets/footer.svg" width="100%" alt="Feito com 🖤 por DarkModeBR">
+  <img src=".github/assets/footer.svg" width="100%" alt="">
 </p>
