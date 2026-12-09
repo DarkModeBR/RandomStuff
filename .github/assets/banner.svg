@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#151b26"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.03"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1280" height="380" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="380" fill="url(#bg)"/>
+    <rect width="1280" height="380" fill="url(#grid)"/>
+    <text x="72" y="108" font-size="22" font-weight="600" fill="#94a3b8" letter-spacing="6">DARKMODEBR /</text>
+    <text x="66" y="200" font-size="100" font-weight="800" fill="#f8fafc" letter-spacing="-2">RandomStuff</text>
+    <text x="72" y="244" font-size="24" fill="#cbd5e1">Extensões, programas e apps que eu fiz, prontos para baixar.</text>
+    
+    <g transform="translate(72 268)">
+      <rect width="184" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="20" y="29" font-size="19">🧩</text>
+      <text x="50" y="29" font-size="19" font-weight="600" fill="#e2e8f0">3 extensões</text>
+    </g>
+    <g transform="translate(270.5 268)">
+      <rect width="184" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="20" y="29" font-size="19">💻</text>
+      <text x="50" y="29" font-size="19" font-weight="600" fill="#e2e8f0">3 programas</text>
+    </g>
+    <g transform="translate(469.0 268)">
+      <rect width="219" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="20" y="29" font-size="19">📱</text>
+      <text x="50" y="29" font-size="19" font-weight="600" fill="#e2e8f0">2 apps Android</text>
+    </g>
+    
+    <g>
+      <rect x="871" y="61" width="68" height="68" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="905" y="108" font-size="36" text-anchor="middle">⚙️</text>
+    </g>
+    <g>
+      <rect x="1001" y="36" width="68" height="68" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="1035" y="83" font-size="36" text-anchor="middle">🔗</text>
+    </g>
+    <g>
+      <rect x="1126" y="86" width="68" height="68" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="1160" y="133" font-size="36" text-anchor="middle">🪠</text>
+    </g>
+    <g>
+      <rect x="926" y="171" width="68" height="68" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="960" y="218" font-size="36" text-anchor="middle">🖱️</text>
+    </g>
+    <g>
+      <rect x="1056" y="156" width="68" height="68" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="1090" y="203" font-size="36" text-anchor="middle">🧹</text>
+    </g>
+    <g>
+      <rect x="1166" y="211" width="68" height="68" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="1200" y="258" font-size="36" text-anchor="middle">🗑️</text>
+    </g>
+    <g>
+      <rect x="866" y="266" width="68" height="68" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="900" y="313" font-size="36" text-anchor="middle">🚗</text>
+    </g>
+    <g>
+      <rect x="1006" y="266" width="68" height="68" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="1040" y="313" font-size="36" text-anchor="middle">📁</text>
+    </g>
+    <rect x="1" y="1" width="1278" height="378" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+  </g>
+</svg>
