@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Chromium-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chromium">
-  <img src="https://img.shields.io/badge/projetos-8-a78bfa?style=for-the-badge" alt="8 projetos">
+  <img src="https://img.shields.io/badge/projetos-10-a78bfa?style=for-the-badge" alt="10 projetos">
 </p>
 
 <p align="center">
@@ -26,6 +26,8 @@
   <a href="https://github.com/DarkModeBR/RandomStuff/raw/main/Extens%C3%B5es/Sonar.zip"><img src=".github/assets/cards/sonar.svg" width="49%" alt="Sonar: Resolve o desafio de áudio do reCAPTCHA com o Whisper rodando no seu computador. Grátis, rápido e sem chave."></a>
   <a href="https://github.com/DarkModeBR/RandomStuff/raw/main/Extens%C3%B5es/LinkLimpo.zip"><img src=".github/assets/cards/linklimpo.svg" width="49%" alt="LinkLimpo: Remove parâmetros de rastreamento de links, pula redirecionadores e bloqueia domínios de rastreamento."></a>
   <a href="https://github.com/DarkModeBR/RandomStuff/raw/main/Extens%C3%B5es/AliExpress%20Debloater.zip"><img src=".github/assets/cards/aliexpress-debloater.svg" width="49%" alt="AliExpress Debloater: Limpa o AliExpress (popups, anúncios, etiquetas e menus), melhora os cards e adiciona modo escuro."></a>
+  <a href="https://github.com/DarkModeBR/RandomStuff/raw/main/Extens%C3%B5es/Axion%20TempMail.zip"><img src=".github/assets/cards/axion-tempmail.svg" width="49%" alt="Axion TempMail: E-mail temporário em um clique (TempMail Bee ou mail.tm), com caixa de entrada, códigos e preenchimento automático."></a>
+  <a href="https://github.com/DarkModeBR/RandomStuff/raw/main/Extens%C3%B5es/Discord%20Token%20Login.zip"><img src=".github/assets/cards/discord-token-login.svg" width="49%" alt="Discord Token Login: Faça login no Discord colando o seu token e troque de conta na hora, direto pelo navegador."></a>
 </p>
 
 <br>
